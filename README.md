@@ -22,15 +22,15 @@ building local-first AI tools, mobile and cloud apps &nbsp;·&nbsp; Pune, India;
 </p>
 
 <p align="center">
-  <a href="https://github.com/yogitaranwa"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyogitaranwa%2Fyogitaranwa%2Fmain%2Fassets%2Fbadges.json&amp;query=%24.contributions&amp;label=Contributions&amp;style=flat-square&amp;color=10B981&amp;logo=github&amp;logoColor=white" alt="Contributions" /></a>
+  <a href="https://github.com/yogitaranwa"><img src="assets/badge-contributions.svg" alt="Contributions" /></a>
   &nbsp;
-  <a href="https://github.com/yogitaranwa"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyogitaranwa%2Fyogitaranwa%2Fmain%2Fassets%2Fbadges.json&amp;query=%24.lines_coded&amp;label=Lines+of+Code&amp;style=flat-square&amp;color=A87C2A&amp;logo=github&amp;logoColor=white" alt="Lines of Code" /></a>
+  <a href="https://github.com/yogitaranwa"><img src="assets/badge-lines.svg" alt="Lines of Code" /></a>
   &nbsp;
-  <a href="https://codeforces.com/profile/Yogitakumari"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyogitaranwa%2Fyogitaranwa%2Fmain%2Fassets%2Fbadges.json&amp;query=%24.codeforces_peak&amp;label=CF+Rating&amp;style=flat-square&amp;color=9B3FA8&amp;logo=codeforces&amp;logoColor=white" alt="CF Rating" /></a>
+  <a href="https://codeforces.com/profile/Yogitakumari"><img src="assets/badge-cf-rating.svg" alt="CF Rating" /></a>
   &nbsp;
-  <a href="https://codeforces.com/profile/Yogitakumari"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyogitaranwa%2Fyogitaranwa%2Fmain%2Fassets%2Fbadges.json&amp;query=%24.codeforces_solved&amp;label=CF+Solved&amp;style=flat-square&amp;color=1F8ACB&amp;logo=codeforces&amp;logoColor=white" alt="CF Solved" /></a>
+  <a href="https://codeforces.com/profile/Yogitakumari"><img src="assets/badge-cf-solved.svg" alt="CF Solved" /></a>
   &nbsp;
-  <a href="https://github.com/yogitaranwa"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyogitaranwa%2Fyogitaranwa%2Fmain%2Fassets%2Fbadges.json&amp;query=%24.visitors&amp;label=Visitors&amp;style=flat-square&amp;color=10B981" alt="Visitors" /></a>
+  <a href="https://github.com/yogitaranwa"><img src="assets/badge-visitors.svg" alt="Visitors" /></a>
 </p>
 
 <img src="assets/flower-strip.png" width="100%" alt="Sunflower, iris, lotus, lily and ylang-ylang on linen" />
@@ -224,14 +224,14 @@ Most of what I build starts as a small day to day problem: a reference photo tha
 
 - **NTSE Scholar (2020)**.
 - **CBSE:** Class 10, **93.6%** (2020); Class 12, **88.8%** (2022).
-- **Codeforces:** Candidate Master, **1901**.
+- **Codeforces:** Candidate Master, **1976**.
 - **ICPC AlgoQueen 2026;** Top 250 and Manipur State Topper.
 - **Adobe India Student Insider (2026–2027)**.
 - **3-year MOU with Manipur Technological Hub** for AgriHive's commercial launch.
 
 <p align="center">
-<img src="assets/cf-rating-light.svg#gh-light-mode-only" width="795" alt="1901 Candidate Master; 561 problems solved." />
-<img src="assets/cf-rating-dark.svg#gh-dark-mode-only" width="795" alt="1901 Candidate Master; 561 problems solved." />
+<img src="assets/cf-rating-light.svg#gh-light-mode-only" width="795" alt="1976 Candidate Master; 572 problems solved." />
+<img src="assets/cf-rating-dark.svg#gh-dark-mode-only" width="795" alt="1976 Candidate Master; 572 problems solved." />
 </p>
 
 <!-- block: stack -->
@@ -280,8 +280,8 @@ Most of what I build starts as a small day to day problem: a reference photo tha
 <div align="center">
 
 <p align="center">
-<img src="assets/top-languages-light.svg#gh-light-mode-only" width="488" alt="Top languages by commit: Python 34.8%; Kotlin 23.9%; TypeScript 19.6%; JavaScript 15.2%; Jupyter Notebook 6.5%." />
-<img src="assets/top-languages-dark.svg#gh-dark-mode-only" width="488" alt="Top languages by commit: Python 34.8%; Kotlin 23.9%; TypeScript 19.6%; JavaScript 15.2%; Jupyter Notebook 6.5%." />
+<img src="assets/top-languages-light.svg#gh-light-mode-only" width="488" alt="Top languages by commit: CSS 38.5%; Python 24.6%; Kotlin 16.9%; JavaScript 10.8%; HTML 9.2%." />
+<img src="assets/top-languages-dark.svg#gh-dark-mode-only" width="488" alt="Top languages by commit: CSS 38.5%; Python 24.6%; Kotlin 16.9%; JavaScript 10.8%; HTML 9.2%." />
 </p>
 
 </div>
