@@ -280,8 +280,8 @@ Most of what I build starts as a small day to day problem: a reference photo tha
 <div align="center">
 
 <p align="center">
-<img src="assets/top-languages-light.svg#gh-light-mode-only" width="488" alt="Top languages by commit: CSS 38.5%; Python 24.6%; Kotlin 16.9%; JavaScript 10.8%; HTML 9.2%." />
-<img src="assets/top-languages-dark.svg#gh-dark-mode-only" width="488" alt="Top languages by commit: CSS 38.5%; Python 24.6%; Kotlin 16.9%; JavaScript 10.8%; HTML 9.2%." />
+<img src="assets/top-languages-light.svg#gh-light-mode-only" width="488" alt="Top languages by commit: JavaScript 47.9%; Python 16.9%; Kotlin 15.5%; Jupyter Notebook 11.3%; HTML 8.5%." />
+<img src="assets/top-languages-dark.svg#gh-dark-mode-only" width="488" alt="Top languages by commit: JavaScript 47.9%; Python 16.9%; Kotlin 15.5%; Jupyter Notebook 11.3%; HTML 8.5%." />
 </p>
 
 </div>
