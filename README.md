@@ -230,8 +230,8 @@ Most of what I build starts as a small day to day problem: a reference photo tha
 - **3-year MOU with Manipur Technological Hub** for AgriHive's commercial launch.
 
 <p align="center">
-<img src="assets/cf-rating-light.svg#gh-light-mode-only" width="795" alt="1976 Candidate Master; 572 problems solved." />
-<img src="assets/cf-rating-dark.svg#gh-dark-mode-only" width="795" alt="1976 Candidate Master; 572 problems solved." />
+<img src="assets/cf-rating-light.svg#gh-light-mode-only" width="795" alt="1976 Candidate Master; 573 problems solved." />
+<img src="assets/cf-rating-dark.svg#gh-dark-mode-only" width="795" alt="1976 Candidate Master; 573 problems solved." />
 </p>
 
 <!-- block: stack -->
